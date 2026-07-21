@@ -1,0 +1,150 @@
+* {
+  font-family: "Cairo";
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+  scroll-behavior: smooth;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  background-color: cadetblue;
+  padding: 10px 100px;
+  border-top: solid crimson;
+  position: fixed;
+  width: 100%;
+}
+
+header a {
+  text-decoration: none;
+  color: white;
+  margin: 10px;
+  font-size: 20px;
+}
+
+header a:hover {
+  font-size: 22px;
+  transition: ease 1s;
+  color: antiquewhite;
+}
+
+.sss {
+  background-image: url(labs.png);
+  background-size: cover;
+  background-attachment: fixed;
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  padding-left: 80px;
+  background-blend-mode: overlay;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.sss p {
+  color: white;
+}
+.sss span {
+  color: crimson;
+}
+.sss h2 {
+  color: cadetblue;
+}
+.sss a {
+  background-color: cadetblue;
+  text-decoration: none;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 20px;
+}
+.sss a:hover {
+  background-color: darkcyan;
+  transition: ease 1s;
+  font-size: 22px;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0px 100px;
+}
+.services h1 {
+  text-align: center;
+  color: cadetblue;
+  margin: 30px 0px;
+}
+.card {
+  text-align: center;
+  width: 280px;
+  padding: 15px;
+  box-shadow: 1px 1px 5px gray;
+  margin-right: 30px;
+  margin-bottom: 40px;
+}
+.card:hover {
+  transform: scale(1.1);
+  transition: 0.5s;
+}
+.card h2 {
+  color: crimson;
+  margin: 10px;
+}
+.iii {
+  font-size: 80px;
+  color: cadetblue;
+}
+.lotti {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: azure;
+}
+
+.lotti h2 {
+  color: crimson;
+  margin: 20px 0px;
+  text-align: center;
+}
+
+.lotti p {
+  padding: 0px 0px;
+  font-size: 20px;
+}
+.lotti-img {
+  width: 30%;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  margin: 30px 100px;
+  height: 400px;
+}
+
+.lotti-desc {
+  width: 50%;
+  margin: 0px 150px;
+}
+
+.up {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: crimson;
+  border-radius: 50%;
+  padding: 5px;
+}
+.up a {
+  text-decoration: none;
+  color: white;
+}
+.up:hover {
+  background-color: cadetblue;
+}
+
+footer {
+  text-align: center;
+  background-color: cadetblue;
+  color: white;
+  padding: 30px;
+}
